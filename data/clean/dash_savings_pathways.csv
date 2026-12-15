@@ -1,0 +1,4 @@
+pathway_id,pathway,unit,gap_vs_peer_median,cost_per_event,savings_full_gap,savings_low,savings_high,savings_stretch
+A,"Fewer hospital stays (inpatient)","hospital stays",1238,12671,15681624,8327664,23988834,25032860
+B,"Fewer skilled nursing (SNF) stays","SNF stays",343,13499,4625439,645502,6158331,7711681
+C,"Lower outpatient facility spending (ER, imaging, hospital outpatient)",dollars,26444497,1,26444497,7350673,44252640,53084248

@@ -1,0 +1,547 @@
+measure,ACO_ID,aco_name,is_mosaic,aco_group,value
+total_spend,A1026,"AHS ACO, LLC",0,Peer,14823.04
+total_spend,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,12453.97
+total_spend,A1247,"RWJBH Accountable Care, LLC",0,Peer,14744.96
+total_spend,A1262,"University Hospitals Coordinated Care",0,Peer,11141.46
+total_spend,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,13227.13
+total_spend,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,12852.64
+total_spend,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,13032.05
+total_spend,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,14050.91
+total_spend,A2500,"York Health Plan",0,Peer,12915.55
+total_spend,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,13114.06
+total_spend,A3236,"PQN - Georgia, LLC",0,Peer,10643.85
+total_spend,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,11344.37
+total_spend,A3547,"Physician Partners of Western PA LLC",0,Peer,13267.75
+total_spend,A3633,"A2 ACO LLC",0,Peer,12790.92
+total_spend,A3671,"Einstein Care Partners, LLC",0,Peer,13442.24
+total_spend,A4548,"Aledade Duwamish ACO, LLC",0,Peer,11013.36
+total_spend,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,11936.18
+total_spend,A4692,"Caravan Health ACO 41 LLC",0,Peer,14069.55
+total_spend,A4931,"IHCI ACO LLC",0,Peer,13115.45
+total_spend,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",12798.71
+total_spend,A5124,"SSM WI ACO LLC",0,Peer,11667.29
+total_spend,A5304,"Centrus Health LLC",0,Peer,13081.86
+total_spend,A5358,"Aledade Accountable Care 155, LLC",0,Peer,15242.28
+total_spend,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,13235.89
+total_spend,A5500,"UW Health ACO, Inc",0,Peer,12445.60
+total_spend,A5617,"Essentia Health ACO, Inc.",0,Peer,13328.70
+inpatient_spend,A1026,"AHS ACO, LLC",0,Peer,4098.85
+inpatient_spend,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,3479.28
+inpatient_spend,A1247,"RWJBH Accountable Care, LLC",0,Peer,3904.92
+inpatient_spend,A1262,"University Hospitals Coordinated Care",0,Peer,3103.71
+inpatient_spend,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,3485.12
+inpatient_spend,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,3084.25
+inpatient_spend,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,3774.49
+inpatient_spend,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,3422.59
+inpatient_spend,A2500,"York Health Plan",0,Peer,3952.76
+inpatient_spend,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,3707.27
+inpatient_spend,A3236,"PQN - Georgia, LLC",0,Peer,2627.52
+inpatient_spend,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,2795.25
+inpatient_spend,A3547,"Physician Partners of Western PA LLC",0,Peer,3718.04
+inpatient_spend,A3633,"A2 ACO LLC",0,Peer,3593.20
+inpatient_spend,A3671,"Einstein Care Partners, LLC",0,Peer,3313.68
+inpatient_spend,A4548,"Aledade Duwamish ACO, LLC",0,Peer,2811.97
+inpatient_spend,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,3205.17
+inpatient_spend,A4692,"Caravan Health ACO 41 LLC",0,Peer,3349.61
+inpatient_spend,A4931,"IHCI ACO LLC",0,Peer,3584.27
+inpatient_spend,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",3528.18
+inpatient_spend,A5124,"SSM WI ACO LLC",0,Peer,3124.65
+inpatient_spend,A5304,"Centrus Health LLC",0,Peer,3590.76
+inpatient_spend,A5358,"Aledade Accountable Care 155, LLC",0,Peer,4062.51
+inpatient_spend,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,3406.92
+inpatient_spend,A5500,"UW Health ACO, Inc",0,Peer,3388.04
+inpatient_spend,A5617,"Essentia Health ACO, Inc.",0,Peer,3542.99
+snf_spend,A1026,"AHS ACO, LLC",0,Peer,945.20
+snf_spend,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,507.56
+snf_spend,A1247,"RWJBH Accountable Care, LLC",0,Peer,851.12
+snf_spend,A1262,"University Hospitals Coordinated Care",0,Peer,540.62
+snf_spend,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,483.99
+snf_spend,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,319.29
+snf_spend,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,873.83
+snf_spend,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,634.14
+snf_spend,A2500,"York Health Plan",0,Peer,548.64
+snf_spend,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,590.15
+snf_spend,A3236,"PQN - Georgia, LLC",0,Peer,320.26
+snf_spend,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,393.15
+snf_spend,A3547,"Physician Partners of Western PA LLC",0,Peer,575.70
+snf_spend,A3633,"A2 ACO LLC",0,Peer,426.64
+snf_spend,A3671,"Einstein Care Partners, LLC",0,Peer,850.85
+snf_spend,A4548,"Aledade Duwamish ACO, LLC",0,Peer,521.79
+snf_spend,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,555.60
+snf_spend,A4692,"Caravan Health ACO 41 LLC",0,Peer,1008.69
+snf_spend,A4931,"IHCI ACO LLC",0,Peer,835.13
+snf_spend,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",649.38
+snf_spend,A5124,"SSM WI ACO LLC",0,Peer,625.55
+snf_spend,A5304,"Centrus Health LLC",0,Peer,380.73
+snf_spend,A5358,"Aledade Accountable Care 155, LLC",0,Peer,1153.90
+snf_spend,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,851.99
+snf_spend,A5500,"UW Health ACO, Inc",0,Peer,471.61
+snf_spend,A5617,"Essentia Health ACO, Inc.",0,Peer,809.44
+outpatient_spend,A1026,"AHS ACO, LLC",0,Peer,3560.86
+outpatient_spend,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,2862.74
+outpatient_spend,A1247,"RWJBH Accountable Care, LLC",0,Peer,3445.52
+outpatient_spend,A1262,"University Hospitals Coordinated Care",0,Peer,3180.35
+outpatient_spend,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,5296.68
+outpatient_spend,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,4663.55
+outpatient_spend,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,4189.54
+outpatient_spend,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,3518.41
+outpatient_spend,A2500,"York Health Plan",0,Peer,3617.92
+outpatient_spend,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,4226.13
+outpatient_spend,A3236,"PQN - Georgia, LLC",0,Peer,2525.00
+outpatient_spend,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,3093.54
+outpatient_spend,A3547,"Physician Partners of Western PA LLC",0,Peer,4098.43
+outpatient_spend,A3633,"A2 ACO LLC",0,Peer,3822.22
+outpatient_spend,A3671,"Einstein Care Partners, LLC",0,Peer,2950.76
+outpatient_spend,A4548,"Aledade Duwamish ACO, LLC",0,Peer,2366.31
+outpatient_spend,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,3558.38
+outpatient_spend,A4692,"Caravan Health ACO 41 LLC",0,Peer,5829.76
+outpatient_spend,A4931,"IHCI ACO LLC",0,Peer,4467.95
+outpatient_spend,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",4381.62
+outpatient_spend,A5124,"SSM WI ACO LLC",0,Peer,3258.70
+outpatient_spend,A5304,"Centrus Health LLC",0,Peer,4152.79
+outpatient_spend,A5358,"Aledade Accountable Care 155, LLC",0,Peer,4309.12
+outpatient_spend,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,4021.56
+outpatient_spend,A5500,"UW Health ACO, Inc",0,Peer,4769.18
+outpatient_spend,A5617,"Essentia Health ACO, Inc.",0,Peer,5328.97
+physician_spend,A1026,"AHS ACO, LLC",0,Peer,5665.27
+physician_spend,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,4614.49
+physician_spend,A1247,"RWJBH Accountable Care, LLC",0,Peer,5817.38
+physician_spend,A1262,"University Hospitals Coordinated Care",0,Peer,3478.77
+physician_spend,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,3020.57
+physician_spend,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,3697.10
+physician_spend,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,3204.04
+physician_spend,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,5658.89
+physician_spend,A2500,"York Health Plan",0,Peer,4033.79
+physician_spend,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,3788.46
+physician_spend,A3236,"PQN - Georgia, LLC",0,Peer,4228.83
+physician_spend,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,4130.69
+physician_spend,A3547,"Physician Partners of Western PA LLC",0,Peer,3494.10
+physician_spend,A3633,"A2 ACO LLC",0,Peer,4018.92
+physician_spend,A3671,"Einstein Care Partners, LLC",0,Peer,5436.78
+physician_spend,A4548,"Aledade Duwamish ACO, LLC",0,Peer,4360.07
+physician_spend,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,3430.91
+physician_spend,A4692,"Caravan Health ACO 41 LLC",0,Peer,3008.04
+physician_spend,A4931,"IHCI ACO LLC",0,Peer,3314.31
+physician_spend,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",3250.69
+physician_spend,A5124,"SSM WI ACO LLC",0,Peer,3572.51
+physician_spend,A5304,"Centrus Health LLC",0,Peer,3973.51
+physician_spend,A5358,"Aledade Accountable Care 155, LLC",0,Peer,4077.73
+physician_spend,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,3803.89
+physician_spend,A5500,"UW Health ACO, Inc",0,Peer,2713.29
+physician_spend,A5617,"Essentia Health ACO, Inc.",0,Peer,2695.88
+home_health_spend,A1026,"AHS ACO, LLC",0,Peer,350.74
+home_health_spend,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,515.64
+home_health_spend,A1247,"RWJBH Accountable Care, LLC",0,Peer,361.98
+home_health_spend,A1262,"University Hospitals Coordinated Care",0,Peer,332.14
+home_health_spend,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,384.86
+home_health_spend,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,593.79
+home_health_spend,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,503.45
+home_health_spend,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,478.08
+home_health_spend,A2500,"York Health Plan",0,Peer,364.13
+home_health_spend,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,442.61
+home_health_spend,A3236,"PQN - Georgia, LLC",0,Peer,383.73
+home_health_spend,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,454.28
+home_health_spend,A3547,"Physician Partners of Western PA LLC",0,Peer,571.61
+home_health_spend,A3633,"A2 ACO LLC",0,Peer,438.65
+home_health_spend,A3671,"Einstein Care Partners, LLC",0,Peer,471.80
+home_health_spend,A4548,"Aledade Duwamish ACO, LLC",0,Peer,412.15
+home_health_spend,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,407.70
+home_health_spend,A4692,"Caravan Health ACO 41 LLC",0,Peer,196.33
+home_health_spend,A4931,"IHCI ACO LLC",0,Peer,385.52
+home_health_spend,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",467.25
+home_health_spend,A5124,"SSM WI ACO LLC",0,Peer,267.06
+home_health_spend,A5304,"Centrus Health LLC",0,Peer,296.12
+home_health_spend,A5358,"Aledade Accountable Care 155, LLC",0,Peer,720.56
+home_health_spend,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,519.28
+home_health_spend,A5500,"UW Health ACO, Inc",0,Peer,304.20
+home_health_spend,A5617,"Essentia Health ACO, Inc.",0,Peer,255.00
+dme_spend,A1026,"AHS ACO, LLC",0,Peer,300.21
+dme_spend,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,398.58
+dme_spend,A1247,"RWJBH Accountable Care, LLC",0,Peer,337.37
+dme_spend,A1262,"University Hospitals Coordinated Care",0,Peer,316.81
+dme_spend,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,500.51
+dme_spend,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,437.48
+dme_spend,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,402.02
+dme_spend,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,416.84
+dme_spend,A2500,"York Health Plan",0,Peer,378.78
+dme_spend,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,353.50
+dme_spend,A3236,"PQN - Georgia, LLC",0,Peer,401.30
+dme_spend,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,403.69
+dme_spend,A3547,"Physician Partners of Western PA LLC",0,Peer,434.59
+dme_spend,A3633,"A2 ACO LLC",0,Peer,473.74
+dme_spend,A3671,"Einstein Care Partners, LLC",0,Peer,360.91
+dme_spend,A4548,"Aledade Duwamish ACO, LLC",0,Peer,389.82
+dme_spend,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,424.24
+dme_spend,A4692,"Caravan Health ACO 41 LLC",0,Peer,495.83
+dme_spend,A4931,"IHCI ACO LLC",0,Peer,424.36
+dme_spend,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",415.75
+dme_spend,A5124,"SSM WI ACO LLC",0,Peer,324.21
+dme_spend,A5304,"Centrus Health LLC",0,Peer,511.67
+dme_spend,A5358,"Aledade Accountable Care 155, LLC",0,Peer,465.82
+dme_spend,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,447.76
+dme_spend,A5500,"UW Health ACO, Inc",0,Peer,325.64
+dme_spend,A5617,"Essentia Health ACO, Inc.",0,Peer,404.72
+ambulance_spend,A1026,"AHS ACO, LLC",0,Peer,110.97
+ambulance_spend,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,108.98
+ambulance_spend,A1247,"RWJBH Accountable Care, LLC",0,Peer,132.28
+ambulance_spend,A1262,"University Hospitals Coordinated Care",0,Peer,124.68
+ambulance_spend,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,121.48
+ambulance_spend,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,106.75
+ambulance_spend,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,157.27
+ambulance_spend,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,114.58
+ambulance_spend,A2500,"York Health Plan",0,Peer,126.91
+ambulance_spend,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,119.81
+ambulance_spend,A3236,"PQN - Georgia, LLC",0,Peer,124.98
+ambulance_spend,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,93.81
+ambulance_spend,A3547,"Physician Partners of Western PA LLC",0,Peer,148.27
+ambulance_spend,A3633,"A2 ACO LLC",0,Peer,157.91
+ambulance_spend,A3671,"Einstein Care Partners, LLC",0,Peer,126.01
+ambulance_spend,A4548,"Aledade Duwamish ACO, LLC",0,Peer,127.91
+ambulance_spend,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,144.01
+ambulance_spend,A4692,"Caravan Health ACO 41 LLC",0,Peer,99.17
+ambulance_spend,A4931,"IHCI ACO LLC",0,Peer,100.02
+ambulance_spend,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",131.59
+ambulance_spend,A5124,"SSM WI ACO LLC",0,Peer,144.44
+ambulance_spend,A5304,"Centrus Health LLC",0,Peer,78.56
+ambulance_spend,A5358,"Aledade Accountable Care 155, LLC",0,Peer,242.55
+ambulance_spend,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,236.32
+ambulance_spend,A5500,"UW Health ACO, Inc",0,Peer,131.68
+ambulance_spend,A5617,"Essentia Health ACO, Inc.",0,Peer,135.23
+hospice_spend,A1026,"AHS ACO, LLC",0,Peer,196.17
+hospice_spend,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,140.26
+hospice_spend,A1247,"RWJBH Accountable Care, LLC",0,Peer,152.79
+hospice_spend,A1262,"University Hospitals Coordinated Care",0,Peer,182.93
+hospice_spend,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,263.38
+hospice_spend,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,231.60
+hospice_spend,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,278.25
+hospice_spend,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,165.94
+hospice_spend,A2500,"York Health Plan",0,Peer,185.48
+hospice_spend,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,188.14
+hospice_spend,A3236,"PQN - Georgia, LLC",0,Peer,260.70
+hospice_spend,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,172.86
+hospice_spend,A3547,"Physician Partners of Western PA LLC",0,Peer,372.21
+hospice_spend,A3633,"A2 ACO LLC",0,Peer,274.27
+hospice_spend,A3671,"Einstein Care Partners, LLC",0,Peer,190.53
+hospice_spend,A4548,"Aledade Duwamish ACO, LLC",0,Peer,245.67
+hospice_spend,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,502.08
+hospice_spend,A4692,"Caravan Health ACO 41 LLC",0,Peer,379.64
+hospice_spend,A4931,"IHCI ACO LLC",0,Peer,328.23
+hospice_spend,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",241.25
+hospice_spend,A5124,"SSM WI ACO LLC",0,Peer,629.71
+hospice_spend,A5304,"Centrus Health LLC",0,Peer,175.26
+hospice_spend,A5358,"Aledade Accountable Care 155, LLC",0,Peer,664.74
+hospice_spend,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,343.08
+hospice_spend,A5500,"UW Health ACO, Inc",0,Peer,638.00
+hospice_spend,A5617,"Essentia Health ACO, Inc.",0,Peer,489.72
+admissions,A1026,"AHS ACO, LLC",0,Peer,264.54
+admissions,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,289.60
+admissions,A1247,"RWJBH Accountable Care, LLC",0,Peer,252.26
+admissions,A1262,"University Hospitals Coordinated Care",0,Peer,234.03
+admissions,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,260.46
+admissions,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,244.00
+admissions,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,281.04
+admissions,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,244.96
+admissions,A2500,"York Health Plan",0,Peer,266.51
+admissions,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,278.24
+admissions,A3236,"PQN - Georgia, LLC",0,Peer,204.07
+admissions,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,221.34
+admissions,A3547,"Physician Partners of Western PA LLC",0,Peer,281.20
+admissions,A3633,"A2 ACO LLC",0,Peer,264.11
+admissions,A3671,"Einstein Care Partners, LLC",0,Peer,261.10
+admissions,A4548,"Aledade Duwamish ACO, LLC",0,Peer,219.27
+admissions,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,238.39
+admissions,A4692,"Caravan Health ACO 41 LLC",0,Peer,236.40
+admissions,A4931,"IHCI ACO LLC",0,Peer,253.45
+admissions,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",278.44
+admissions,A5124,"SSM WI ACO LLC",0,Peer,231.72
+admissions,A5304,"Centrus Health LLC",0,Peer,271.95
+admissions,A5358,"Aledade Accountable Care 155, LLC",0,Peer,306.49
+admissions,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,244.61
+admissions,A5500,"UW Health ACO, Inc",0,Peer,242.95
+admissions,A5617,"Essentia Health ACO, Inc.",0,Peer,236.65
+er_visits,A1026,"AHS ACO, LLC",0,Peer,510.25
+er_visits,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,627.64
+er_visits,A1247,"RWJBH Accountable Care, LLC",0,Peer,546.57
+er_visits,A1262,"University Hospitals Coordinated Care",0,Peer,564.12
+er_visits,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,675.45
+er_visits,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,608.08
+er_visits,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,628.15
+er_visits,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,527.46
+er_visits,A2500,"York Health Plan",0,Peer,587.69
+er_visits,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,643.62
+er_visits,A3236,"PQN - Georgia, LLC",0,Peer,481.37
+er_visits,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,545.98
+er_visits,A3547,"Physician Partners of Western PA LLC",0,Peer,661.60
+er_visits,A3633,"A2 ACO LLC",0,Peer,596.56
+er_visits,A3671,"Einstein Care Partners, LLC",0,Peer,580.68
+er_visits,A4548,"Aledade Duwamish ACO, LLC",0,Peer,522.80
+er_visits,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,686.96
+er_visits,A4692,"Caravan Health ACO 41 LLC",0,Peer,598.00
+er_visits,A4931,"IHCI ACO LLC",0,Peer,599.16
+er_visits,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",666.54
+er_visits,A5124,"SSM WI ACO LLC",0,Peer,698.29
+er_visits,A5304,"Centrus Health LLC",0,Peer,575.13
+er_visits,A5358,"Aledade Accountable Care 155, LLC",0,Peer,754.05
+er_visits,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,673.71
+er_visits,A5500,"UW Health ACO, Inc",0,Peer,659.44
+er_visits,A5617,"Essentia Health ACO, Inc.",0,Peer,692.56
+er_to_admit,A1026,"AHS ACO, LLC",0,Peer,206.08
+er_to_admit,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,227.04
+er_to_admit,A1247,"RWJBH Accountable Care, LLC",0,Peer,198.94
+er_to_admit,A1262,"University Hospitals Coordinated Care",0,Peer,168.62
+er_to_admit,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,181.74
+er_to_admit,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,169.65
+er_to_admit,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,211.25
+er_to_admit,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,189.65
+er_to_admit,A2500,"York Health Plan",0,Peer,198.18
+er_to_admit,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,209.92
+er_to_admit,A3236,"PQN - Georgia, LLC",0,Peer,142.56
+er_to_admit,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,161.26
+er_to_admit,A3547,"Physician Partners of Western PA LLC",0,Peer,201.44
+er_to_admit,A3633,"A2 ACO LLC",0,Peer,170.84
+er_to_admit,A3671,"Einstein Care Partners, LLC",0,Peer,218.76
+er_to_admit,A4548,"Aledade Duwamish ACO, LLC",0,Peer,155.32
+er_to_admit,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,161.52
+er_to_admit,A4692,"Caravan Health ACO 41 LLC",0,Peer,120.20
+er_to_admit,A4931,"IHCI ACO LLC",0,Peer,171.88
+er_to_admit,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",212.64
+er_to_admit,A5124,"SSM WI ACO LLC",0,Peer,148.59
+er_to_admit,A5304,"Centrus Health LLC",0,Peer,179.29
+er_to_admit,A5358,"Aledade Accountable Care 155, LLC",0,Peer,202.97
+er_to_admit,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,149.25
+er_to_admit,A5500,"UW Health ACO, Inc",0,Peer,162.31
+er_to_admit,A5617,"Essentia Health ACO, Inc.",0,Peer,124.60
+ct_scans,A1026,"AHS ACO, LLC",0,Peer,779.74
+ct_scans,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,753.78
+ct_scans,A1247,"RWJBH Accountable Care, LLC",0,Peer,747.55
+ct_scans,A1262,"University Hospitals Coordinated Care",0,Peer,725.59
+ct_scans,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,951.46
+ct_scans,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,805.38
+ct_scans,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,889.65
+ct_scans,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,773.42
+ct_scans,A2500,"York Health Plan",0,Peer,817.11
+ct_scans,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,858.49
+ct_scans,A3236,"PQN - Georgia, LLC",0,Peer,721.57
+ct_scans,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,840.05
+ct_scans,A3547,"Physician Partners of Western PA LLC",0,Peer,907.01
+ct_scans,A3633,"A2 ACO LLC",0,Peer,776.63
+ct_scans,A3671,"Einstein Care Partners, LLC",0,Peer,869.00
+ct_scans,A4548,"Aledade Duwamish ACO, LLC",0,Peer,737.00
+ct_scans,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,891.30
+ct_scans,A4692,"Caravan Health ACO 41 LLC",0,Peer,759.27
+ct_scans,A4931,"IHCI ACO LLC",0,Peer,914.76
+ct_scans,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",869.65
+ct_scans,A5124,"SSM WI ACO LLC",0,Peer,797.01
+ct_scans,A5304,"Centrus Health LLC",0,Peer,782.62
+ct_scans,A5358,"Aledade Accountable Care 155, LLC",0,Peer,856.55
+ct_scans,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,801.20
+ct_scans,A5500,"UW Health ACO, Inc",0,Peer,908.51
+ct_scans,A5617,"Essentia Health ACO, Inc.",0,Peer,772.73
+mri_scans,A1026,"AHS ACO, LLC",0,Peer,309.12
+mri_scans,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,249.24
+mri_scans,A1247,"RWJBH Accountable Care, LLC",0,Peer,311.74
+mri_scans,A1262,"University Hospitals Coordinated Care",0,Peer,213.59
+mri_scans,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,286.70
+mri_scans,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,304.99
+mri_scans,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,221.48
+mri_scans,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,357.57
+mri_scans,A2500,"York Health Plan",0,Peer,223.56
+mri_scans,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,245.57
+mri_scans,A3236,"PQN - Georgia, LLC",0,Peer,268.51
+mri_scans,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,266.67
+mri_scans,A3547,"Physician Partners of Western PA LLC",0,Peer,234.17
+mri_scans,A3633,"A2 ACO LLC",0,Peer,309.36
+mri_scans,A3671,"Einstein Care Partners, LLC",0,Peer,306.47
+mri_scans,A4548,"Aledade Duwamish ACO, LLC",0,Peer,229.42
+mri_scans,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,219.91
+mri_scans,A4692,"Caravan Health ACO 41 LLC",0,Peer,219.37
+mri_scans,A4931,"IHCI ACO LLC",0,Peer,233.06
+mri_scans,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",228.85
+mri_scans,A5124,"SSM WI ACO LLC",0,Peer,217.18
+mri_scans,A5304,"Centrus Health LLC",0,Peer,276.99
+mri_scans,A5358,"Aledade Accountable Care 155, LLC",0,Peer,230.37
+mri_scans,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,235.28
+mri_scans,A5500,"UW Health ACO, Inc",0,Peer,299.09
+mri_scans,A5617,"Essentia Health ACO, Inc.",0,Peer,235.68
+snf_discharges,A1026,"AHS ACO, LLC",0,Peer,42.60
+snf_discharges,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,38.34
+snf_discharges,A1247,"RWJBH Accountable Care, LLC",0,Peer,39.99
+snf_discharges,A1262,"University Hospitals Coordinated Care",0,Peer,38.83
+snf_discharges,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,36.93
+snf_discharges,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,20.02
+snf_discharges,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,57.70
+snf_discharges,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,38.52
+snf_discharges,A2500,"York Health Plan",0,Peer,36.12
+snf_discharges,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,36.64
+snf_discharges,A3236,"PQN - Georgia, LLC",0,Peer,20.50
+snf_discharges,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,26.35
+snf_discharges,A3547,"Physician Partners of Western PA LLC",0,Peer,44.99
+snf_discharges,A3633,"A2 ACO LLC",0,Peer,25.86
+snf_discharges,A3671,"Einstein Care Partners, LLC",0,Peer,52.42
+snf_discharges,A4548,"Aledade Duwamish ACO, LLC",0,Peer,32.48
+snf_discharges,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,44.76
+snf_discharges,A4692,"Caravan Health ACO 41 LLC",0,Peer,56.09
+snf_discharges,A4931,"IHCI ACO LLC",0,Peer,46.61
+snf_discharges,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",45.77
+snf_discharges,A5124,"SSM WI ACO LLC",0,Peer,37.41
+snf_discharges,A5304,"Centrus Health LLC",0,Peer,25.18
+snf_discharges,A5358,"Aledade Accountable Care 155, LLC",0,Peer,62.92
+snf_discharges,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,40.42
+snf_discharges,A5500,"UW Health ACO, Inc",0,Peer,33.69
+snf_discharges,A5617,"Essentia Health ACO, Inc.",0,Peer,46.36
+snf_los,A1026,"AHS ACO, LLC",0,Peer,27.00
+snf_los,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,23.00
+snf_los,A1247,"RWJBH Accountable Care, LLC",0,Peer,28.00
+snf_los,A1262,"University Hospitals Coordinated Care",0,Peer,24.00
+snf_los,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,22.00
+snf_los,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,27.00
+snf_los,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,25.00
+snf_los,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,24.00
+snf_los,A2500,"York Health Plan",0,Peer,24.00
+snf_los,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,24.00
+snf_los,A3236,"PQN - Georgia, LLC",0,Peer,23.00
+snf_los,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,25.00
+snf_los,A3547,"Physician Partners of Western PA LLC",0,Peer,23.00
+snf_los,A3633,"A2 ACO LLC",0,Peer,29.00
+snf_los,A3671,"Einstein Care Partners, LLC",0,Peer,25.00
+snf_los,A4548,"Aledade Duwamish ACO, LLC",0,Peer,27.00
+snf_los,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,22.00
+snf_los,A4692,"Caravan Health ACO 41 LLC",0,Peer,27.00
+snf_los,A4931,"IHCI ACO LLC",0,Peer,27.00
+snf_los,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",23.00
+snf_los,A5124,"SSM WI ACO LLC",0,Peer,28.00
+snf_los,A5304,"Centrus Health LLC",0,Peer,24.00
+snf_los,A5358,"Aledade Accountable Care 155, LLC",0,Peer,33.00
+snf_los,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,28.00
+snf_los,A5500,"UW Health ACO, Inc",0,Peer,23.00
+snf_los,A5617,"Essentia Health ACO, Inc.",0,Peer,24.00
+snf_pay_per_stay,A1026,"AHS ACO, LLC",0,Peer,19338.00
+snf_pay_per_stay,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,12540.00
+snf_pay_per_stay,A1247,"RWJBH Accountable Care, LLC",0,Peer,19284.00
+snf_pay_per_stay,A1262,"University Hospitals Coordinated Care",0,Peer,12848.00
+snf_pay_per_stay,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,12353.00
+snf_pay_per_stay,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,14828.00
+snf_pay_per_stay,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,14124.00
+snf_pay_per_stay,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,14885.00
+snf_pay_per_stay,A2500,"York Health Plan",0,Peer,13917.00
+snf_pay_per_stay,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,14234.00
+snf_pay_per_stay,A3236,"PQN - Georgia, LLC",0,Peer,14334.00
+snf_pay_per_stay,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,14099.00
+snf_pay_per_stay,A3547,"Physician Partners of Western PA LLC",0,Peer,11839.00
+snf_pay_per_stay,A3633,"A2 ACO LLC",0,Peer,15439.00
+snf_pay_per_stay,A3671,"Einstein Care Partners, LLC",0,Peer,15077.00
+snf_pay_per_stay,A4548,"Aledade Duwamish ACO, LLC",0,Peer,14808.00
+snf_pay_per_stay,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,11657.00
+snf_pay_per_stay,A4692,"Caravan Health ACO 41 LLC",0,Peer,17084.00
+snf_pay_per_stay,A4931,"IHCI ACO LLC",0,Peer,16808.00
+snf_pay_per_stay,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",13499.00
+snf_pay_per_stay,A5124,"SSM WI ACO LLC",0,Peer,15646.00
+snf_pay_per_stay,A5304,"Centrus Health LLC",0,Peer,14042.00
+snf_pay_per_stay,A5358,"Aledade Accountable Care 155, LLC",0,Peer,17327.00
+snf_pay_per_stay,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,19775.00
+snf_pay_per_stay,A5500,"UW Health ACO, Inc",0,Peer,13171.00
+snf_pay_per_stay,A5617,"Essentia Health ACO, Inc.",0,Peer,16501.00
+pcp_visits,A1026,"AHS ACO, LLC",0,Peer,4584.33
+pcp_visits,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,6268.36
+pcp_visits,A1247,"RWJBH Accountable Care, LLC",0,Peer,4738.61
+pcp_visits,A1262,"University Hospitals Coordinated Care",0,Peer,4825.72
+pcp_visits,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,3532.74
+pcp_visits,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,3851.50
+pcp_visits,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,3954.10
+pcp_visits,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,4269.11
+pcp_visits,A2500,"York Health Plan",0,Peer,4007.43
+pcp_visits,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,4031.06
+pcp_visits,A3236,"PQN - Georgia, LLC",0,Peer,6313.47
+pcp_visits,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,6334.63
+pcp_visits,A3547,"Physician Partners of Western PA LLC",0,Peer,3571.81
+pcp_visits,A3633,"A2 ACO LLC",0,Peer,3435.29
+pcp_visits,A3671,"Einstein Care Partners, LLC",0,Peer,4809.73
+pcp_visits,A4548,"Aledade Duwamish ACO, LLC",0,Peer,7022.81
+pcp_visits,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,2901.58
+pcp_visits,A4692,"Caravan Health ACO 41 LLC",0,Peer,3223.40
+pcp_visits,A4931,"IHCI ACO LLC",0,Peer,2834.59
+pcp_visits,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",4329.17
+pcp_visits,A5124,"SSM WI ACO LLC",0,Peer,3277.40
+pcp_visits,A5304,"Centrus Health LLC",0,Peer,4415.68
+pcp_visits,A5358,"Aledade Accountable Care 155, LLC",0,Peer,3878.82
+pcp_visits,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,4871.47
+pcp_visits,A5500,"UW Health ACO, Inc",0,Peer,3975.00
+pcp_visits,A5617,"Essentia Health ACO, Inc.",0,Peer,2865.88
+specialist_visits,A1026,"AHS ACO, LLC",0,Peer,7817.24
+specialist_visits,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,6151.31
+specialist_visits,A1247,"RWJBH Accountable Care, LLC",0,Peer,8128.75
+specialist_visits,A1262,"University Hospitals Coordinated Care",0,Peer,5206.91
+specialist_visits,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,4252.89
+specialist_visits,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,5951.20
+specialist_visits,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,3814.51
+specialist_visits,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,7615.64
+specialist_visits,A2500,"York Health Plan",0,Peer,4377.42
+specialist_visits,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,4998.47
+specialist_visits,A3236,"PQN - Georgia, LLC",0,Peer,5346.82
+specialist_visits,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,5650.58
+specialist_visits,A3547,"Physician Partners of Western PA LLC",0,Peer,4570.85
+specialist_visits,A3633,"A2 ACO LLC",0,Peer,4194.38
+specialist_visits,A3671,"Einstein Care Partners, LLC",0,Peer,7061.86
+specialist_visits,A4548,"Aledade Duwamish ACO, LLC",0,Peer,4395.60
+specialist_visits,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,3136.08
+specialist_visits,A4692,"Caravan Health ACO 41 LLC",0,Peer,2795.68
+specialist_visits,A4931,"IHCI ACO LLC",0,Peer,4309.67
+specialist_visits,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",4808.82
+specialist_visits,A5124,"SSM WI ACO LLC",0,Peer,3394.82
+specialist_visits,A5304,"Centrus Health LLC",0,Peer,5028.07
+specialist_visits,A5358,"Aledade Accountable Care 155, LLC",0,Peer,4004.66
+specialist_visits,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,3719.94
+specialist_visits,A5500,"UW Health ACO, Inc",0,Peer,3300.25
+specialist_visits,A5617,"Essentia Health ACO, Inc.",0,Peer,2662.07
+readmission_rate,A1026,"AHS ACO, LLC",0,Peer,14.43
+readmission_rate,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,16.40
+readmission_rate,A1247,"RWJBH Accountable Care, LLC",0,Peer,15.25
+readmission_rate,A1262,"University Hospitals Coordinated Care",0,Peer,15.67
+readmission_rate,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,15.47
+readmission_rate,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,16.01
+readmission_rate,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,16.20
+readmission_rate,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,15.59
+readmission_rate,A2500,"York Health Plan",0,Peer,14.97
+readmission_rate,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,16.08
+readmission_rate,A3236,"PQN - Georgia, LLC",0,Peer,15.09
+readmission_rate,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,14.68
+readmission_rate,A3547,"Physician Partners of Western PA LLC",0,Peer,16.17
+readmission_rate,A3633,"A2 ACO LLC",0,Peer,16.16
+readmission_rate,A3671,"Einstein Care Partners, LLC",0,Peer,17.21
+readmission_rate,A4548,"Aledade Duwamish ACO, LLC",0,Peer,15.50
+readmission_rate,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,14.07
+readmission_rate,A4692,"Caravan Health ACO 41 LLC",0,Peer,13.70
+readmission_rate,A4931,"IHCI ACO LLC",0,Peer,14.96
+readmission_rate,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",15.84
+readmission_rate,A5124,"SSM WI ACO LLC",0,Peer,14.67
+readmission_rate,A5304,"Centrus Health LLC",0,Peer,15.32
+readmission_rate,A5358,"Aledade Accountable Care 155, LLC",0,Peer,16.52
+readmission_rate,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,16.48
+readmission_rate,A5500,"UW Health ACO, Inc",0,Peer,14.92
+readmission_rate,A5617,"Essentia Health ACO, Inc.",0,Peer,15.12
+quality_score,A1026,"AHS ACO, LLC",0,Peer,79.92
+quality_score,A1095,"Oakwood Accountable Care Organization, LLC",0,Peer,83.53
+quality_score,A1247,"RWJBH Accountable Care, LLC",0,Peer,85.77
+quality_score,A1262,"University Hospitals Coordinated Care",0,Peer,88.23
+quality_score,A1297,"Physician Organization of Michigan ACO, LLC",0,Peer,76.63
+quality_score,A1535,"Ochsner Accountable Care Network, LLC",0,Peer,92.96
+quality_score,A1552,"Keystone Accountable Care Organization, LLC",0,Peer,78.91
+quality_score,A2024,"Accountable Care Organization of Pennsylvania, LLC",0,Peer,76.03
+quality_score,A2500,"York Health Plan",0,Peer,92.06
+quality_score,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",0,Peer,87.40
+quality_score,A3236,"PQN - Georgia, LLC",0,Peer,85.05
+quality_score,A3504,"Novant Health Accountable Care Organization I, LLC",0,Peer,92.51
+quality_score,A3547,"Physician Partners of Western PA LLC",0,Peer,77.47
+quality_score,A3633,"A2 ACO LLC",0,Peer,74.22
+quality_score,A3671,"Einstein Care Partners, LLC",0,Peer,72.79
+quality_score,A4548,"Aledade Duwamish ACO, LLC",0,Peer,76.70
+quality_score,A4626,"West Michigan Accountable Care Organization, LLC",0,Peer,84.28
+quality_score,A4692,"Caravan Health ACO 41 LLC",0,Peer,69.98
+quality_score,A4931,"IHCI ACO LLC",0,Peer,83.27
+quality_score,A5033,"Henry Ford Physicians Accountable Care Organization, LLC",1,"Mosaic ACO",82.07
+quality_score,A5124,"SSM WI ACO LLC",0,Peer,88.96
+quality_score,A5304,"Centrus Health LLC",0,Peer,78.66
+quality_score,A5358,"Aledade Accountable Care 155, LLC",0,Peer,57.33
+quality_score,A5403,"Main Street Rural Health Sycamore ACO LLC",0,Peer,100.00
+quality_score,A5500,"UW Health ACO, Inc",0,Peer,76.16
+quality_score,A5617,"Essentia Health ACO, Inc.",0,Peer,92.13

@@ -1,0 +1,85 @@
+perf_year,measure,label,category,mosaic,peer_median,n_peers
+2022,admissions,"Hospital discharges per 1,000",Utilization,281.32,249.94,20
+2023,admissions,"Hospital discharges per 1,000",Utilization,291.94,252.10,21
+2024,admissions,"Hospital discharges per 1,000",Utilization,288.96,256.24,23
+2025,admissions,"Hospital discharges per 1,000",Utilization,278.44,252.26,25
+2022,ambulance_spend,"Ambulance spending per patient ($)",Spending,113.47,105.30,20
+2023,ambulance_spend,"Ambulance spending per patient ($)",Spending,124.57,118.63,21
+2024,ambulance_spend,"Ambulance spending per patient ($)",Spending,124.93,125.71,23
+2025,ambulance_spend,"Ambulance spending per patient ($)",Spending,131.59,126.01,25
+2022,ct_scans,"CT scans per 1,000",Utilization,877.72,763.70,20
+2023,ct_scans,"CT scans per 1,000",Utilization,853.00,734.75,21
+2024,ct_scans,"CT scans per 1,000",Utilization,862.12,787.63,23
+2025,ct_scans,"CT scans per 1,000",Utilization,869.65,801.20,25
+2022,dme_spend,"Medical equipment (DME) spending per patient ($)",Spending,348.84,314.93,20
+2023,dme_spend,"Medical equipment (DME) spending per patient ($)",Spending,382.28,352.25,21
+2024,dme_spend,"Medical equipment (DME) spending per patient ($)",Spending,421.52,419.68,23
+2025,dme_spend,"Medical equipment (DME) spending per patient ($)",Spending,415.75,403.69,25
+2022,er_to_admit,"ER visits leading to admission per 1,000",Utilization,218.49,180.53,20
+2023,er_to_admit,"ER visits leading to admission per 1,000",Utilization,222.52,176.59,21
+2024,er_to_admit,"ER visits leading to admission per 1,000",Utilization,222.21,180.35,23
+2025,er_to_admit,"ER visits leading to admission per 1,000",Utilization,212.64,171.88,25
+2022,er_visits,"ER visits per 1,000",Utilization,681.74,576.22,20
+2023,er_visits,"ER visits per 1,000",Utilization,696.10,583.29,21
+2024,er_visits,"ER visits per 1,000",Utilization,687.60,604.70,23
+2025,er_visits,"ER visits per 1,000",Utilization,666.54,599.16,25
+2022,home_health_spend,"Home health spending per patient ($)",Spending,468.87,418.70,20
+2023,home_health_spend,"Home health spending per patient ($)",Spending,473.57,408.31,21
+2024,home_health_spend,"Home health spending per patient ($)",Spending,487.33,400.13,23
+2025,home_health_spend,"Home health spending per patient ($)",Spending,467.25,407.70,25
+2022,hospice_spend,"Hospice spending per patient ($)",Spending,201.61,216.76,20
+2023,hospice_spend,"Hospice spending per patient ($)",Spending,200.65,245.77,21
+2024,hospice_spend,"Hospice spending per patient ($)",Spending,246.05,226.45,23
+2025,hospice_spend,"Hospice spending per patient ($)",Spending,241.25,260.70,25
+2022,inpatient_spend,"Inpatient spending per patient ($)",Spending,2914.49,2844.34,20
+2023,inpatient_spend,"Inpatient spending per patient ($)",Spending,3282.68,3150.76,21
+2024,inpatient_spend,"Inpatient spending per patient ($)",Spending,3458.01,3394.69,23
+2025,inpatient_spend,"Inpatient spending per patient ($)",Spending,3528.18,3479.28,25
+2022,mri_scans,"MRIs per 1,000",Utilization,226.93,240.34,20
+2023,mri_scans,"MRIs per 1,000",Utilization,209.21,233.14,21
+2024,mri_scans,"MRIs per 1,000",Utilization,213.62,256.87,23
+2025,mri_scans,"MRIs per 1,000",Utilization,228.85,245.57,25
+2022,outpatient_spend,"Outpatient facility spending per patient ($)",Spending,3815.66,2970.95,20
+2023,outpatient_spend,"Outpatient facility spending per patient ($)",Spending,4053.90,3015.49,21
+2024,outpatient_spend,"Outpatient facility spending per patient ($)",Spending,4081.71,3344.37,23
+2025,outpatient_spend,"Outpatient facility spending per patient ($)",Spending,4381.62,3822.22,25
+2022,pcp_visits,"Primary care visits per 1,000",Utilization,3176.12,3276.55,20
+2023,pcp_visits,"Primary care visits per 1,000",Utilization,3284.58,3268.77,21
+2024,pcp_visits,"Primary care visits per 1,000",Utilization,4221.90,3522.81,23
+2025,pcp_visits,"Primary care visits per 1,000",Utilization,4329.17,4007.43,25
+2022,physician_spend,"Physician / Part B spending per patient ($)",Spending,2749.45,3223.16,20
+2023,physician_spend,"Physician / Part B spending per patient ($)",Spending,2949.85,3530.94,21
+2024,physician_spend,"Physician / Part B spending per patient ($)",Spending,3159.51,3899.96,23
+2025,physician_spend,"Physician / Part B spending per patient ($)",Spending,3250.69,3803.89,25
+2022,quality_score,"Quality score (0-100)",Quality,76.15,81.63,20
+2023,quality_score,"Quality score (0-100)",Quality,83.74,85.76,21
+2024,quality_score,"Quality score (0-100)",Quality,87.70,85.02,23
+2025,quality_score,"Quality score (0-100)",Quality,82.07,83.27,25
+2022,readmission_rate,"30-day readmission rate (%)",Quality,16.29,15.40,20
+2023,readmission_rate,"30-day readmission rate (%)",Quality,16.39,15.72,21
+2024,readmission_rate,"30-day readmission rate (%)",Quality,15.94,15.59,23
+2025,readmission_rate,"30-day readmission rate (%)",Quality,15.84,15.47,25
+2022,snf_discharges,"SNF discharges per 1,000",Utilization,48.76,47.93,20
+2023,snf_discharges,"SNF discharges per 1,000",Utilization,46.60,42.32,21
+2024,snf_discharges,"SNF discharges per 1,000",Utilization,43.87,40.92,23
+2025,snf_discharges,"SNF discharges per 1,000",Utilization,45.77,38.52,25
+2022,snf_los,"SNF average length of stay (days)",Utilization,23.00,24.00,20
+2023,snf_los,"SNF average length of stay (days)",Utilization,24.00,26.00,21
+2024,snf_los,"SNF average length of stay (days)",Utilization,23.00,25.00,23
+2025,snf_los,"SNF average length of stay (days)",Utilization,23.00,25.00,25
+2022,snf_pay_per_stay,"SNF payment per stay ($)",Utilization,12048.00,12582.00,20
+2023,snf_pay_per_stay,"SNF payment per stay ($)",Utilization,12989.00,12893.00,21
+2024,snf_pay_per_stay,"SNF payment per stay ($)",Utilization,13112.00,13595.00,23
+2025,snf_pay_per_stay,"SNF payment per stay ($)",Utilization,13499.00,14808.00,25
+2022,snf_spend,"Skilled nursing (SNF) spending per patient ($)",Spending,553.27,530.91,20
+2023,snf_spend,"Skilled nursing (SNF) spending per patient ($)",Spending,616.22,550.82,21
+2024,snf_spend,"Skilled nursing (SNF) spending per patient ($)",Spending,612.26,541.69,23
+2025,snf_spend,"Skilled nursing (SNF) spending per patient ($)",Spending,649.38,575.70,25
+2022,specialist_visits,"Specialist visits per 1,000",Utilization,3444.32,4034.93,20
+2023,specialist_visits,"Specialist visits per 1,000",Utilization,3520.42,4042.72,21
+2024,specialist_visits,"Specialist visits per 1,000",Utilization,4439.34,4439.98,23
+2025,specialist_visits,"Specialist visits per 1,000",Utilization,4808.82,4395.60,25
+2022,total_spend,"Total spending per patient ($)",Spending,10919.04,10630.59,20
+2023,total_spend,"Total spending per patient ($)",Spending,11822.21,11498.12,21
+2024,total_spend,"Total spending per patient ($)",Spending,12320.47,12372.81,23
+2025,total_spend,"Total spending per patient ($)",Spending,12798.71,13081.86,25

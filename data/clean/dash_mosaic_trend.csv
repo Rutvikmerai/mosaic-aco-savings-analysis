@@ -1,0 +1,5 @@
+perf_year,aco_name_in_file,patients,benchmark,total_spending,savings_generated,savings_earned,savings_rate_pct,quality_score,risk_score,spending_per_patient,risk_adj_spending_per_patient,pct_dual_eligible,public_savings_announced,public_savings_rate_announced
+2022,"Mosaic ACO",45807,531354501,517059347,14295154,10506938,2.69,76.15,1.066,11644,10919,14.42,NULL,NULL
+2023,"Mosaic ACO",42577,532190575,514967111,17223464,12659246,3.24,83.74,1.052,12432,11822,13.72,NULL,NULL
+2024,"Henry Ford Physicians Accountable Care Organization, LLC",45639,602080774,574907710,27173063,19972201,4.51,87.70,1.049,12919,12320,9.76,27200000,4.5
+2025,"Henry Ford Physicians Accountable Care Organization, LLC",46231,639132327,605050972,34081356,25049796,5.33,82.07,1.049,13422,12799,9.58,34100000,NULL

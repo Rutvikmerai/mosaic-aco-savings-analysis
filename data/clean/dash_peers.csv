@@ -1,0 +1,26 @@
+peer_rank,ACO_ID,aco_name,risk_group,match_distance
+1,A1297,"Physician Organization of Michigan ACO, LLC",Two-Sided,0.344
+2,A2735,"Lehigh Valley Health Network Accountable Care Organization, LLC",Two-Sided,0.519
+3,A1535,"Ochsner Accountable Care Network, LLC",Two-Sided,0.571
+4,A2024,"Accountable Care Organization of Pennsylvania, LLC",Two-Sided,0.629
+5,A4931,"IHCI ACO LLC",Two-Sided,0.663
+6,A1552,"Keystone Accountable Care Organization, LLC",Two-Sided,0.685
+7,A5304,"Centrus Health LLC",Two-Sided,0.711
+8,A1095,"Oakwood Accountable Care Organization, LLC",Two-Sided,0.717
+9,A3547,"Physician Partners of Western PA LLC",Two-Sided,0.754
+10,A1262,"University Hospitals Coordinated Care",Two-Sided,0.762
+11,A3671,"Einstein Care Partners, LLC",Two-Sided,0.774
+12,A3633,"A2 ACO LLC",Two-Sided,0.788
+13,A1026,"AHS ACO, LLC",Two-Sided,0.815
+14,A5358,"Aledade Accountable Care 155, LLC",Two-Sided,0.818
+15,A2500,"York Health Plan",Two-Sided,0.839
+16,A3236,"PQN - Georgia, LLC",Two-Sided,0.877
+17,A5500,"UW Health ACO, Inc",Two-Sided,0.879
+18,A3504,"Novant Health Accountable Care Organization I, LLC",Two-Sided,0.879
+19,A4626,"West Michigan Accountable Care Organization, LLC",Two-Sided,0.889
+20,A4692,"Caravan Health ACO 41 LLC",Two-Sided,0.892
+21,A1247,"RWJBH Accountable Care, LLC",Two-Sided,0.898
+22,A5124,"SSM WI ACO LLC",Two-Sided,0.908
+23,A4548,"Aledade Duwamish ACO, LLC",Two-Sided,0.909
+24,A5403,"Main Street Rural Health Sycamore ACO LLC",Two-Sided,0.912
+25,A5617,"Essentia Health ACO, Inc.",Two-Sided,0.941

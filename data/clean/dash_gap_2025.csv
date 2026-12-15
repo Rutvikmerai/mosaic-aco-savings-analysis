@@ -1,0 +1,22 @@
+measure,label,category,direction,risk_adjusted,flag,flag_order,mosaic,peer_median,ci_low,ci_high,peer_p25,gap_pct,pct_peers_below_mosaic,sort_order
+admissions,"Hospital discharges per 1,000",Utilization,lower,1,Opportunity,1,278.44,252.26,238.39,264.54,236.65,10.4,84,10
+ambulance_spend,"Ambulance spending per patient ($)",Spending,lower,1,"Above median (not significant)",2,131.59,126.01,114.58,135.23,110.97,4.4,60,8
+ct_scans,"CT scans per 1,000",Utilization,lower,1,Opportunity,1,869.65,801.20,773.42,858.49,772.73,8.5,76,13
+dme_spend,"Medical equipment (DME) spending per patient ($)",Spending,lower,1,"Above median (not significant)",2,415.75,403.69,378.78,434.59,360.91,3.0,56,7
+er_to_admit,"ER visits leading to admission per 1,000",Utilization,lower,1,Opportunity,1,212.64,171.88,161.52,198.94,161.26,23.7,92,12
+er_visits,"ER visits per 1,000",Utilization,lower,1,Opportunity,1,666.54,599.16,575.13,659.44,564.12,11.2,76,11
+home_health_spend,"Home health spending per patient ($)",Spending,lower,1,"Above median (not significant)",2,467.25,407.70,361.98,471.80,350.74,14.6,68,6
+hospice_spend,"Hospice spending per patient ($)",Spending,context,1,"Context only",5,241.25,260.70,188.14,343.08,185.48,-7.5,44,9
+inpatient_spend,"Inpatient spending per patient ($)",Spending,lower,1,"Above median (not significant)",2,3528.18,3479.28,3313.68,3593.20,3205.17,1.4,56,2
+mri_scans,"MRIs per 1,000",Utilization,lower,1,Strength,4,228.85,245.57,230.37,286.70,229.42,-6.8,24,14
+outpatient_spend,"Outpatient facility spending per patient ($)",Spending,lower,1,Opportunity,1,4381.62,3822.22,3445.52,4226.13,3258.70,14.6,76,4
+pcp_visits,"Primary care visits per 1,000",Utilization,context,1,"Context only",5,4329.17,4007.43,3571.81,4738.61,3532.74,8.0,60,18
+physician_spend,"Physician / Part B spending per patient ($)",Spending,lower,1,Strength,4,3250.69,3803.89,3478.77,4130.69,3430.91,-14.5,20,5
+quality_score,"Quality score (0-100)",Quality,higher,0,"Below median (not significant)",2,82.07,83.27,76.70,87.40,76.63,-1.4,48,21
+readmission_rate,"30-day readmission rate (%)",Quality,lower,0,"Above median (not significant)",2,15.84,15.47,14.97,16.08,14.96,2.4,64,20
+snf_discharges,"SNF discharges per 1,000",Utilization,lower,1,Opportunity,1,45.77,38.52,36.12,44.76,33.69,18.8,76,15
+snf_los,"SNF average length of stay (days)",Utilization,lower,0,Strength,4,23.00,25.00,24.00,27.00,24.00,-8.0,8,16
+snf_pay_per_stay,"SNF payment per stay ($)",Utilization,lower,0,Strength,4,13499.00,14808.00,14042.00,15646.00,13917.00,-8.8,24,17
+snf_spend,"Skilled nursing (SNF) spending per patient ($)",Spending,lower,1,"Above median (not significant)",2,649.38,575.70,507.56,835.13,483.99,12.8,64,3
+specialist_visits,"Specialist visits per 1,000",Utilization,context,1,"Context only",5,4808.82,4395.60,4004.66,5346.82,3814.51,9.4,56,19
+total_spend,"Total spending per patient ($)",Spending,lower,1,"In line",3,12798.71,13081.86,12453.97,13267.75,12445.60,-2.2,36,1
