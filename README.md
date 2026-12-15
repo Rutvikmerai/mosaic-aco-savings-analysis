@@ -4,7 +4,7 @@ An analysis of public CMS Medicare Shared Savings Program data for Mosaic ACO, H
 
 *Independent portfolio project using only public data. Not affiliated with or reviewed by Henry Ford Health. All dollar figures are estimates.*
 
-![Mosaic at a glance](images/dashboard_page1_overview.jpg)
+![Mosaic at a glance](images/dashboard_page1_overview.JPG)
 
 ---
 
@@ -17,7 +17,7 @@ An analysis of public CMS Medicare Shared Savings Program data for Mosaic ACO, H
 
 **Recommendation:** focus prevention on ER visits that end in admission, Mosaic's largest gap (212.6 vs. 171.9 per 1,000), and track that rate against the peer median every quarter. Full memo: [`docs/2026-12-14_mosaic-aco-savings-recommendations.md`](docs/2026-12-14_mosaic-aco-savings-recommendations.md)
 
-![Where the next savings are](images/dashboard_page2_savings.jpg)
+![Where the next savings are](images/dashboard_page2_savings.JPG)
 
 ---
 
