@@ -86,4 +86,4 @@ Four years of CMS results (about 470 ACOs per year) were loaded into MySQL and c
 
 ---
 
-*Data: CMS Medicare Shared Savings Program Performance Year Financial and Quality Results (data.cms.gov). Public figures: Henry Ford Health news releases on Mosaic ACO shared savings, December 2025 and December 2026. Full code, decision log and dashboard: [GitHub repository link].*
+*Data: CMS Medicare Shared Savings Program Performance Year Financial and Quality Results (data.cms.gov). Public figures: Henry Ford Health news releases on Mosaic ACO shared savings, December 2025 and December 2026. Full code, decision log and dashboard: https://github.com/Rutvikmerai/mosaic-aco-savings-analysis.*
